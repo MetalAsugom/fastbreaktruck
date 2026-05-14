@@ -15,7 +15,7 @@ public abstract class Bebida implements Item{
     public String toString() {
         return """
                 Item: %s, Empaquetado: %s, Precio: %f
-                """.formatted(nombre(), empaquetado(), pvp());
+                """.formatted(this.nombre(), this.empaquetado().envoltorio(), this.pvp());
     }
 
     
