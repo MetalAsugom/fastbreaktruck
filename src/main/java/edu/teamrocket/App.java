@@ -1,5 +1,8 @@
 package edu.teamrocket;
 
+import edu.teamrocket.behaviour.FastBreakTruck;
+import edu.teamrocket.domain.Desayuno;
+
 public class App {
 
 	public static void main(String[] args) {
@@ -25,11 +28,5 @@ public class App {
 		/**
 		 * Plumbus
 		 */
-
-		eyeDes = FastBreakTruck.prepararEyeHoles();
-		FastBreakTruck.incluirJuguete(eyeDes);
-		System.out.println("\nEyeholes con plumbus!");
-		eyeDes.mostrarItems();
-		System.out.print("Precio pedido: " + eyeDes.getCoste());
 	}
 }
