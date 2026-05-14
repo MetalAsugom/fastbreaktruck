@@ -4,7 +4,7 @@ import edu.teamrocket.types.Cereales;
 
 public class Smiggles extends Cereales{
     private final String NOMBRE = "Smiggles";
-    private final Float PVP = 30f;
+    private final Float PVP = 50f;
 
     @Override
     public String nombre() {
