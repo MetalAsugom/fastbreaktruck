@@ -14,9 +14,5 @@ public class FleebJuice extends Bebida{
     @Override
     public Float pvp() {
     return this.PVP;
-    }
-
-    
-
-    
+    } 
 }   
